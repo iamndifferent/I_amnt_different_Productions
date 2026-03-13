@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genera tu Música con IA | Diferent's</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="diferente.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<canvas id="code-canvas"></canvas>
+
+<!-- ── NAVEGACIÓN ──────────────────────────────────── -->
+<nav id="nav">
+  <a class="nav-logo">
+    <img src="Medios/logo diferent.png" height="85" width="195">
+  </a>
+  <ul class="nav-links">
+    <li><a>Quiénes somos</a></li>
+    <li><a>Proyectos</a></li>
+    <li><a href="#" class="active">Maquetas</a></li>
+    <li><a>Top Global</a></li>
+    <li><a>Noticias</a></li>
+    <li><a href="#contacto" class="nav-cta">Empieza a Crear</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── MENÚ MÓVIL ──────────────────────────────────── -->
+<div class="mobile-menu" id="mob">
+  <a>Quiénes somos</a>
+  <a>Proyectos</a>
+  <a href="#">Maquetas</a>
+  <a>Top Global</a>
+  <a>Noticias</a>
+  <a href="#contacto">Empieza a Crear</a>
+</div>
+
+<!-- ── HERO ────────────────────────────────────────── -->
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="Medios/video pagina dif.webm" type="video/WEBM">
+  </video>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content fade-up">
+    <div class="hero-eyebrow">🎵 Música Generada por IA</div>
+    <h1>Convierte tu Personalidad en <em>Música Original</em></h1>
+    <p class="hero-sub">
+      Cuéntanos quién eres, qué sientes y qué te mueve.
+      Nuestra IA analiza tu personalidad y gustos para generar
+      canciones únicas validadas por grandes sellos musicales.
+    </p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn-primary">→ Genera tu Canción</a>
+      <a href="#servicios" class="btn-ghost">Ver Géneros Disponibles</a>
+    </div>
+  </div>
+
+  <div class="hero-features fade-up" style="transition-delay:.15s">
+    <div class="hf-item">
+      <div class="hf-icon">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div class="hf-text">
+        <h4>Análisis de Personalidad Musical</h4>
+        <p>Estudiamos tus gustos, emociones y estilo de vida para crear tu perfil sonoro único.</p>
+      </div>
+    </div>
+    <div class="hf-item">
+      <div class="hf-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      </div>
+      <div class="hf-text">
+        <h4>IA que Compone por Ti</h4>
+        <p>Tecnología de última generación que transforma tu esencia en beats, melodías y letras originales.</p>
+      </div>
+    </div>
+    <div class="hf-item">
+      <div class="hf-icon">
+        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+      </div>
+      <div class="hf-text">
+        <h4>Validada por Sellos Musicales</h4>
+        <p>Tus canciones son revisadas y certificadas por nuestros socios de la industria musical global.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST BAR ───────────────────────────────────── -->
+<div class="trust-bar fade-up">
+  <span class="trust-label">Colaboramos con </span>
+  <div class="trust-sep"></div>
+  <div class="trust-tags">
+    <span class="tag accent">Music I</span>
+    <span class="tag accent">GEMINIS</span>
+    <span class="tag accent">DOOPLOOPS</span>
+    <span class="tag accent">SOUNDCLOUD</span>
+    <span class="tag">Diferent's Production</span>
+    <span class="tag">GABHY MUSIC</span>
+    <span class="tag">PWD</span>
+    <span class="tag">MUSIC SONNYC</span>
+  </div>
+</div>
+
+<!-- ── SERVICIOS ───────────────────────────────────── -->
+<section id="servicios">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Géneros & Capacidades</div>
+    <h2 class="sec-title">Estilos <em>Musicales</em> generados por IA</h2>
+    <p class="sec-desc">
+      Nuestra IA domina todos los géneros y los fusiona con tu personalidad
+      para crear sonidos que realmente te representan.
+    </p>
+  </div>
+
+  <div class="services-grid">
+    <!-- Card 1 -->
+    <div class="srv-card fade-up">
+      <div class="srv-icon">
+        <svg viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+      </div>
+      <span class="srv-badge">Producción</span>
+      <h3>Trap & Urban</h3>
+      <p>Beats oscuros, hi-hats veloces y 808s profundos. Nuestra IA crea instrumentales de trap y música urbana adaptados a tu energía y actitud personal.</p>
+      <div class="srv-footer"><span>→</span> Trap · Drill · Afrobeats</div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="srv-card fade-up" style="transition-delay:.07s">
+      <div class="srv-icon">
+        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+      </div>
+      <span class="srv-badge">Electrónica</span>
+      <h3>Electronic & Dance</h3>
+      <p>Desde house y techno hasta synthwave y lo-fi. La IA analiza tus emociones para componer el drop y la progresión perfecta para ti.</p>
+      <div class="srv-footer"><span>→</span> House · Techno · Lo-Fi</div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="srv-card fade-up" style="transition-delay:.14s">
+      <div class="srv-icon">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <span class="srv-badge">Letras IA</span>
+      <h3>Composición de Letras</h3>
+      <p>No solo música, también palabras. La IA escribe letras que hablan de tu historia, tus vivencias y tu forma de ver el mundo, en tu idioma y estilo.</p>
+      <div class="srv-footer"><span>→</span> Letras · Hooks · Coros</div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="srv-card fade-up" style="transition-delay:.21s">
+      <div class="srv-icon">
+        <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <span class="srv-badge">Fusión</span>
+      <h3>Géneros Fusionados</h3>
+      <p>¿Por qué elegir uno solo? Combinamos géneros basándonos en tu perfil para crear un sonido híbrido único que solo puede ser tuyo.</p>
+      <div class="srv-footer"><span>→</span> Mezcla · Fusión · Estilo Único</div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="srv-card fade-up" style="transition-delay:.28s">
+      <div class="srv-icon">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+      </div>
+      <span class="srv-badge">Validación</span>
+      <h3>Certificación Musical</h3>
+      <p>Cada canción generada pasa por el filtro de nuestros socios de la industria. Sellos y productores reales validan la calidad y originalidad de tu obra.</p>
+      <div class="srv-footer"><span>→</span> Sellos · Productores · Calidad</div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="srv-card fade-up" style="transition-delay:.35s">
+      <div class="srv-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+      </div>
+      <span class="srv-badge">Derechos</span>
+      <h3>Propiedad Intelectual</h3>
+      <p>La música generada es 100% tuya. Gestionamos los derechos de autor y te asesoramos para que puedas distribuir, monetizar y proteger tu obra legalmente.</p>
+      <div class="srv-footer"><span>→</span> Derechos · Distribución · Royalties</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESO ──────────────────────────────────────── -->
+<section class="process-bg">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Metodología</div>
+    <h2 class="sec-title">Cómo <em>creamos</em> tu canción</h2>
+    <p class="sec-desc">
+      Un proceso diseñado para capturar tu esencia y convertirla
+      en música original, validada y lista para compartir con el mundo.
+    </p>
+  </div>
+
+  <div class="process-grid">
+    <div class="steps fade-up">
+      <div class="step">
+        <span class="step-num">01</span>
+        <div class="step-pip"></div>
+        <div>
+          <div class="step-title">Tu Perfil Sonoro</div>
+          <p class="step-desc">Completamos contigo un análisis de personalidad musical: tus géneros favoritos, artistas de referencia, emociones y estilo de vida.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <div class="step-pip"></div>
+        <div>
+          <div class="step-title">Composición con IA</div>
+          <p class="step-desc">Nuestra inteligencia artificial procesa tu perfil y genera múltiples propuestas musicales: estructura, melodía, armonía y letras personalizadas.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <div class="step-pip"></div>
+        <div>
+          <div class="step-title">Producción & Mezcla</div>
+          <p class="step-desc">La canción pasa por producción automatizada y refinada: instrumentación, mezcla y masterización para un sonido profesional y listo para plataformas.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">04</span>
+        <div class="step-pip"></div>
+        <div>
+          <div class="step-title">Validación por la Industria</div>
+          <p class="step-desc">Nuestros socios musicales —sellos, productores y A&Rs— revisan y certifican la originalidad y calidad de cada canción generada.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">05</span>
+        <div class="step-pip"></div>
+        <div>
+          <div class="step-title">Tu Canción en el Mundo</div>
+          <p class="step-desc">Recibes tu canción con derechos asegurados. Te ayudamos a distribuirla en Spotify, Apple Music, SoundCloud y más plataformas globales.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="code-panel fade-up" style="transition-delay:.2s">
+      <div class="code-tabs">
+        <div class="code-tab active">tu_cancion.json</div>
+        <div class="code-tab">perfil.ts</div>
+        <div class="code-tab">generar.sh</div>
+      </div>
+      <div class="code-body">
+<span class="t-op">{</span><br>
+&nbsp;&nbsp;<span class="t-str">"proyecto"</span><span class="t-op">:</span> <span class="t-str">"Generación Musical IA"</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;<span class="t-str">"artista"</span><span class="t-op">:</span> <span class="t-str">"[TU NOMBRE]"</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;<span class="t-str">"fases"</span><span class="t-op">: [</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-op">{</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"id"</span><span class="t-op">:</span> <span class="t-num">1</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"nombre"</span><span class="t-op">:</span> <span class="t-str">"Perfil Sonoro"</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"minutos"</span><span class="t-op">:</span> <span class="t-num">5</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"estado"</span><span class="t-op">:</span> <span class="t-fn">"completado"</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-op">},</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-op">{</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"id"</span><span class="t-op">:</span> <span class="t-num">2</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"nombre"</span><span class="t-op">:</span> <span class="t-str">"Composición IA"</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"minutos"</span><span class="t-op">:</span> <span class="t-num">3</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"estado"</span><span class="t-op">:</span> <span class="t-var">"en_progreso"</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-op">},</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-op">{</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"id"</span><span class="t-op">:</span> <span class="t-num">3</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"nombre"</span><span class="t-op">:</span> <span class="t-str">"Validación Sello"</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"minutos"</span><span class="t-op">:</span> <span class="t-num">10</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"estado"</span><span class="t-op">:</span> <span class="t-cmt">"pendiente"</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-op">}</span><br>
+&nbsp;&nbsp;<span class="t-op">],</span><br>
+&nbsp;&nbsp;<span class="t-str">"derechos_asegurados"</span><span class="t-op">:</span> <span class="t-num">true</span><span class="t-op">,</span><br>
+&nbsp;&nbsp;<span class="t-str">"plataformas"</span><span class="t-op">: [</span><span class="t-str">"Spotify"</span><span class="t-op">,</span> <span class="t-str">"Apple Music"</span><span class="t-op">,</span> <span class="t-str">"SoundCloud"</span><span class="t-op">]</span><br>
+<span class="t-op">}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── POR QUÉ NOSOTROS ─────────────────────────────── -->
+<section>
+  <div class="section-header fade-up">
+    <div class="eyebrow">Por qué Diferent's</div>
+    <h2 class="sec-title">Lo que nos <em>diferencia</em></h2>
+  </div>
+  <div class="why-grid fade-up">
+    <div class="why-item">
+      <div class="why-num">1.</div>
+      <h4>IA entrenada con millones de canciones reales</h4>
+      <p>Nuestro modelo ha aprendido de los mejores artistas del mundo para garantizar que cada composición suene profesional y emocionalmente conectada contigo.</p>
+    </div>
+    <div class="why-item">
+      <div class="why-num">2.</div>
+      <h4>Música 100% personalizada a tu personalidad</h4>
+      <p>No generamos canciones genéricas. Cada producción es única y refleja quién eres: tus gustos, tu historia y tu forma de sentir la música.</p>
+    </div>
+    <div class="why-item">
+      <div class="why-num">3.</div>
+      <h4>Validación real por la industria musical</h4>
+      <p>Colaboramos con sellos, productores y A&Rs para que cada canción pase un control de calidad profesional antes de llegar a tus manos.</p>
+    </div>
+    <div class="why-item">
+      <div class="why-num">4.</div>
+      <h4>Tus derechos, tu música, tu éxito</h4>
+      <p>Todo lo que se genera es tuyo. Te acompañamos en la distribución, monetización y protección de tu obra en las principales plataformas del mundo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACTO ─────────────────────────────────────── -->
+<section class="contact-bg" id="contacto">
+  <div class="contact-grid">
+    <div class="fade-up">
+      <div class="eyebrow">Empieza a Crear</div>
+      <h2>¿Listo para que la IA componga <em>tu canción ideal?</em></h2>
+      <p>Completa el formulario y en minutos nuestra IA comenzará a analizar tu perfil musical. Recibirás propuestas de canciones originales, validadas por la industria y listas para ser tuyas.</p>
+      <div class="feat-list">
+        <div class="feat">
+          <div class="feat-ico">✓</div>
+          <div class="feat-text">
+            <h5>Análisis de personalidad musical sin compromiso</h5>
+            <p>Descubre tu perfil sonoro de forma gratuita y sin ataduras.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">✓</div>
+          <div class="feat-text">
+            <h5>Primera maqueta lista en menos de 24 horas</h5>
+            <p>Recibe tu canción personalizada directamente en tu correo.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">✓</div>
+          <div class="feat-text">
+            <h5>Avalada por productores y sellos reales</h5>
+            <p>Nuestros socios de la industria garantizan la calidad de cada producción.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card fade-up" style="transition-delay:.15s">
+      <div class="form-head">
+        <div class="fh-dot"></div>
+        <div class="fh-dot2"></div>
+        <div class="fh-dot2"></div>
+        <span>Crea tu Perfil Musical con IA</span>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="fg">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" class="fc" placeholder="Tu nombre artístico">
+          </div>
+          <div class="fg">
+            <label for="apellidos">Apellidos</label>
+            <input type="text" id="apellidos" class="fc" placeholder="Tus apellidos">
+          </div>
+        </div>
+        <div class="fg">
+          <label for="email">Email *</label>
+          <input type="email" id="email" class="fc" placeholder="donde enviamos tu canción" required>
+        </div>
+        <div class="fg">
+          <label for="empresa">Ciudad / País *</label>
+          <input type="text" id="empresa" class="fc" placeholder="¿Desde dónde creas?" required>
+        </div>
+        <div class="fg">
+          <label for="cargo">¿Cuál es tu rol? *</label>
+          <select id="cargo" class="fc" required>
+            <option value="">Selecciona tu perfil</option>
+            <option>Artista independiente</option>
+            <option>Productor musical</option>
+            <option>Compositor / Letrista</option>
+            <option>Aficionado a la música</option>
+            <option>Creador de contenido</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="area">Género musical favorito *</label>
+          <select id="area" class="fc" required>
+            <option value="">¿Qué tipo de música te define?</option>
+            <option>Trap / Hip-Hop / Drill</option>
+            <option>Electrónica / House / Techno</option>
+            <option>R&B / Soul / Neo Soul</option>
+            <option>Pop / Indie Pop</option>
+            <option>Reggaetón / Urbano Latino</option>
+            <option>Fusión / Varios géneros</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="urgencia">¿Qué emoción o historia quieres que cuente tu canción? *</label>
+          <input type="text" id="urgencia" class="fc" placeholder="Cuéntanos brevemente…" required>
+        </div>
+        <div class="chk-group">
+          <input type="checkbox" id="gdpr" required>
+          <label for="gdpr">Acepto la <a href="#">política de privacidad</a> y los términos del servicio</label>
+        </div>
+        <button type="submit" class="btn-submit" id="submit-btn">
+          → GENERAR MI CANCIÓN CON IA
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ───────────────────────────────────────── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="Medios/logo diferent.png" height="180" width="300" alt="Diferent's Production">
+      <p>Plataforma de música generada por IA. Transformamos tu personalidad y gustos en canciones originales, validadas por los mejores de la industria musical global.</p>
+      <div class="footer-socials">
+        <a href="#" class="soc" target="_blank" aria-label="LinkedIn">in</a>
+        <a href="#" class="soc" target="_blank" aria-label="Instagram">ig</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Menú</h5>
+      <ul>
+        <li><a href="#">Quiénes somos</a></li>
+        <li><a href="#">Proyectos</a></li>
+        <li><a href="#">Maquetas</a></li>
+        <li><a href="#">Top Global</a></li>
+        <li><a href="#">Noticias</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Géneros</h5>
+      <ul>
+        <li><a href="#">Trap &amp; Urban</a></li>
+        <li><a href="#">Electronic &amp; Dance</a></li>
+        <li><a href="#">R&amp;B &amp; Soul</a></li>
+        <li><a href="#">Pop &amp; Indie</a></li>
+        <li><a href="#">Géneros Fusionados</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Legal</h5>
+      <ul>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+        <li><a href="#">Aviso legal</a></li>
+        <li><a href="#">Derechos de autor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Diferent's Production. Todos los derechos reservados.</span>
+    <div class="footer-status">
+      <div class="status-dot"></div>
+      <span>IA activa y generando música</span>
+    </div>
+  </div>
+</footer>
+
+<script src="diferentes.js"></script>
+</body>
+</html>
